@@ -19,3 +19,8 @@ In this file we had the original working controller.
 - Added to the on_enter_playPlayL(x) a data.append()
 - Changed the switchOn function, to more clean statements
 - Deleted check else statement in parseToCsv 
+
+### Filename first test version: oradio_controlV1_4.py
+#### Added and changed code:
+- Changed switchcOn function
+- Fixed logButton() to parse to csv file and make it the right data 
