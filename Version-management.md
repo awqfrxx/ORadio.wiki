@@ -3,13 +3,13 @@
 ### Filename original: oradio_controlV1_0.py
 In this file we had the original working controller.
 
-### Filename first test version: oradio_controlV1_0.py
+### Filename first test version: oradio_controlV1_1.py
 #### Added and changed code:
 - Added imported pandas.
 - Added the class Interaction, with an object output data.
 - We changed the switchOff function so it appended the data whenever the function was triggered.
 
-### Filename first test version: oradio_controlV1_1.py
+### Filename first test version: oradio_controlV1_2.py
 #### Added and changed code:
 - Changed the structure of the class Interacion
 - Added the function parseToCsv, to add the data to a csv file
