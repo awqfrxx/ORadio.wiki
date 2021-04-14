@@ -14,7 +14,7 @@ In this file we had the original working controller.
 - Changed the structure of the class Interaction
 - Added the function parseToCsv, to add the data to a csv file
 
-### Filename first test version: oradio_controlV1_2.py
+### Filename first test version: oradio_controlV1_3.py
 #### Added and changed code:
 - Added to the on_enter_playPlayL(x) a data.append()
 - Changed the switchOn function, to more clean statements
